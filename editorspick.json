@@ -1,27 +1,11 @@
 {
-  "Heist Masterminds & High Stakes": [
-    161,
-    949,
-    9654,
-    388,
-    27205,
-    23168
-  ],
-  "Rainy Day Nostalgia & Comfort": [
-    194,
-    129,
-    346648,
-    207,
-    120467,
-    10315
-  ],
-  "Time Loops & Paradox Traps": [
-    1119449,
-    863873,
-    979137,
-    696806,
-    588228,
-    577922
+  "Plot Twists That Broke The Internet": [
+    414906,
+    1101383,
+    807,
+    1283515,
+    1368166,
+    210577
   ],
   "Cosmic Dread & Space Horizons": [
     157336,
@@ -30,5 +14,21 @@
     286217,
     17431,
     593
+  ],
+  "Post-Apocalyptic Survival & Wastelands": [
+    42188,
+    55420,
+    585378,
+    31011,
+    152601,
+    765245
+  ],
+  "Cyberpunk & Rogue AI": [
+    8065,
+    1557,
+    281826,
+    413052,
+    9989,
+    201088
   ]
 }
